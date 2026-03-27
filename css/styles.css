@@ -1,72 +1,86 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #ffffff;
-  color: #000000;
+  background-color: #f4f7fb;
+  color: #1f2a44;
 }
 
 .container {
   max-width: 900px;
   margin: 0 auto;
-  padding: 10px;
+  padding: 20px;
 }
 
 .header {
-  background-color: #cccccc;
-  padding: 15px;
+  background-color: #dbe7f5;
+  padding: 25px 15px;
   text-align: center;
+  border-radius: 16px;
 }
 
 .logo {
-  font-size: 24px;
+  font-size: 28px;
   font-weight: bold;
+  margin-bottom: 8px;
 }
 
 .subtitle {
-  font-size: 14px;
+  font-size: 15px;
+  color: #4f5d75;
 }
 
 .section {
-  padding: 20px 0;
+  padding: 30px 0;
 }
 
 .section-title {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
+  font-size: 26px;
 }
 
 .tasks-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 14px;
   justify-content: center;
 }
 
 .task-btn {
-  padding: 10px;
-  background-color: #007bff;
+  padding: 14px 22px;
+  background-color: #5b8def;
   color: white;
   border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  min-width: 170px;
+  box-shadow: 0 4px 12px rgba(91, 141, 239, 0.25);
 }
 
 .task-btn:hover {
-  background-color: #0056b3;
+  background-color: #3f73d8;
 }
 
 .task-number {
   font-weight: bold;
   display: block;
+  margin-bottom: 4px;
 }
 
 .info-box {
-  margin-top: 20px;
-  padding: 10px;
-  border: 1px solid #000;
+  margin-top: 30px;
+  padding: 18px;
+  border: 1px solid #c8d6e5;
+  background-color: #ffffff;
+  border-radius: 14px;
 }
 
 .footer {
-  margin-top: 20px;
-  padding: 10px;
-  background-color: #cccccc;
+  margin-top: 30px;
+  padding: 16px;
+  background-color: #dbe7f5;
   text-align: center;
+  border-radius: 16px;
+  color: #4f5d75;
 }
